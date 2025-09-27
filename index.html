@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Amit Sharma - Creative Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="advanced-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="greeting">Hi, I'm</span>
+                    <span class="name" data-text="Your Name">Amit Sharma</span>
+                </h1>
+                <div class="typewriter-container">
+                    <span class="typewriter-text">I am a </span>
+                    <span class="typewriter" data-words="Full Stack Developer,UI/UX Designer,Creative Coder,Problem Solver"></span>
+                </div>
+                <p class="hero-description">
+                    🚀 Crafting digital experiences that inspire and engage users. I transform ideas into powerful, scalable solutions that drive business growth.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/c/919415112116" class="btn btn-primary" target="_blank">🎯 Explore My Work</a>
+                    <a href="https://wa.me/919415112116?text=hii" class="btn btn-secondary" target="_blank">💬 Let's Connect</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card card-1">
+                    <i class="fab fa-react"></i>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fab fa-node-js"></i>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fab fa-python"></i>
+                </div>
+                <div class="hero-avatar">
+                    <div class="avatar-inner">
+                        <img src="img/me.jpg" alt="Profile">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">About Me</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                    ✨ Discover my journey, passion, and the story behind the code
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p>
+                        💡 I'm a passionate full-stack developer who transforms complex ideas into elegant digital solutions. With expertise in cutting-edge technologies, I create seamless user experiences that drive real business results. Every line of code I write is crafted with precision, creativity, and purpose.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-count="50">46</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="3">1</span>
+                            <span class="stat-label">Year Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="25">43</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500&h=600&fit=crop" alt="About">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Education</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                    My academic journey and qualifications
+                </p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024 - 2027</div>
+                        <h3>Bachelor of Business Administration</h3>
+                        </h3>
+                        <h4>University of Lucknow</h4>
+                        <p>Graduated with honors, specializing in Software Engineering and Web Development. Relevant coursework included Data Structures, Algorithms, Database Management, and Human-Computer Interaction.</p>
+                        <div class="achievements">
+                            <!-- <span class="achievement">GPA: 3.8/4.0</span> -->
+                            <span class="achievement">Dean's List</span>
+                            <span class="achievement">Business Plan Competition Winner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 2024</div>
+                        <h3>Full Stack Web Development</h3>
+                        <h4>G-net Computer Institute</h4>
+                        <p>Completed course covering PHP, SQL, MySQL, MongoDB, stack, DevOps, WordPressand modern development practices. Built multiple real-world projects.</p>
+                        <div class="achievements">
+                            <!-- <span class="achievement">100+ Hours</span> -->
+                            <span class="achievement">15 Projects</span>
+                            <span class="achievement">Certificate of Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 2024</div>
+                        <h3>Senior Secondary School</h3>
+                        <h4>National Inter College</h4>
+                        <p>Completed with distinction in Biology, Physics, and Chemistry.</p>
+                        <div class="achievements">
+                            <span class="achievement">69% Grade</span>
+                            <!-- <span class="achievement">Math Olympiad Winner</span> -->
+                            <!-- <span class="achievement">Science Fair Champion</span> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 2024</div>
+                        <h3>Higher Secondary School</h3>
+                        <h4>Maa Shri Vindhyavasini Inter College</h4>
+                        <p>Completed with distinction in Mathematics, Social Science, and Computer.</p>
+                        <div class="achievements">
+                            <span class="achievement">74.5% Grade</span>
+                            <!-- <span class="achievement">Math Olympiad Winner</span> -->
+                            <!-- <span class="achievement">Science Fair Champion</span> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Work Experience</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                    My professional journey and achievements
+                </p>
+            </div>
+            <div class="experience-grid">
+                <div class="experience-card" data-aos="fade-up">
+                    <div class="experience-header">
+                        <div class="company-logo">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="experience-info">
+                            <h3>Full Stack Web Development</h3>
+                            <h4>InternPe</h4>
+                            <span class="duration">2024</span>
+                        </div>
+                    </div>
+                    <div class="experience-content">
+                        <p>Leading frontend development for enterprise web applications serving 10K+ users. Implemented modern React architecture and improved performance by 40%.</p>
+                        <ul class="responsibilities">
+                            <li>Developed responsive web applications using React, TypeScript, and Next.js</li>
+                            <li>Collaborated with cross-functional teams to deliver high-quality products</li>
+                            <li>Mentored junior developers and conducted code reviews</li>
+                            <li>Optimized application performance and implemented best practices</li>
+                            <li>Built custom WordPress themes and plugins for client websites</li>
+                            <li>Developed REST APIs using Node.js and Express</li>
+                            <li>Implemented payment gateways and e-commerce functionality</li>
+                            <li>Managed database design and optimization</li>
+                        </ul>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                            <span>PHP</span>
+                            <span>SQL/MySQL</span>
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Next.js</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="experience-header">
+                        <div class="company-logo">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="experience-info">
+                            <h3>AI Responce & Workflow</h3>
+                            <h4>Techeot Solutions</h4>
+                            <span class="duration">2022 - 2023</span>
+                        </div>
+                    </div>
+                    <div class="experience-content">
+                        <p>Developed and maintained multiple client websites and web applications. Worked on both frontend and backend technologies to deliver complete solutions.</p>
+                        <ul class="responsibilities">
+                            <li>Train AI models for improved response accuracy</li>
+                            <li>Developed REST APIs using Node.js and Express</li>
+                            <li>Create prompt templates for AI interactions</li>
+                            <li>Check AI Response accuracy</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>WordPress</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- <div class="experience-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="experience-header">
+                        <div class="company-logo">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="experience-info">
+                            <h3>Frontend Developer Intern</h3>
+                            <h4>StartUp Innovations</h4>
+                            <span class="duration">2021 - 2022</span>
+                        </div>
+                    </div>
+                    <div class="experience-content">
+                        <p>Started my professional journey as an intern, learning modern web development practices and contributing to real-world projects.</p>
+                        <ul class="responsibilities">
+                            <li>Converted UI/UX designs into responsive web pages</li>
+                            <li>Implemented interactive features using vanilla JavaScript</li>
+                            <li>Collaborated with design team to ensure pixel-perfect implementation</li>
+                            <li>Participated in agile development processes</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Technical Skills</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                    Technologies I work with
+                </p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category" data-aos="fade-up">
+                    <h3>Frontend</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                            <div class="skill-level" data-level="95"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                            <div class="skill-level" data-level="88"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <h3>Backend</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                            <div class="skill-level" data-level="82"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                            <div class="skill-level" data-level="78"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>MongoDB</span>
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-server"></i>
+                            <span>Express.js</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <h3>Tools & Others</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                            <div class="skill-level" data-level="92"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                            <div class="skill-level" data-level="75"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>TypeScript</span>
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-aws"></i>
+                            <span>AWS</span>
+                            <div class="skill-level" data-level="60"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-regular fa-file-excel"></i>
+                            <span>Advance Excel</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-solid fa-paintbrush"></i>
+                            <span>Graphics Design</span>
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fa-brands fa-wordpress"></i>
+                            <span>WordPress</span>
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                    Some of my recent work
+                </p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="Project 1">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-stack e-commerce solution with React, Node.js, and MongoDB</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&h=400&fit=crop" alt="Project 2">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p>Collaborative task management with real-time updates</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>Socket.io</span>
+                            <span>Express</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Project 3">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Data Visualization Dashboard</h3>
+                        <p>Interactive dashboard for data analysis and visualization</p>
+                        <div class="project-tech">
+                            <span>D3.js</span>
+                            <span>Python</span>
+                            <span>Flask</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+                <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+                    Let's work together on your next project
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>amitshofficial@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+91 9415112116-</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Lucknow, India</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/amitshofficial" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/amitshofficial/" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://twitter.com/amitshofficial" class="social-link" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/amitshofficial/" class="social-link" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" data-aos="fade-left" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="name" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" id="phone" placeholder="Your Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" id="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" id="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span class="btn-text">📧 Send Message</span>
+                        <span class="btn-loader" style="display: none;">
+                        </span>
+                    </button>
+                    <div class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-section">
+                        <div class="footer-logo">
+                            <h3 class="logo-text">Portfolio</h3>
+                            <p>Creating amazing digital experiences with passion and innovation.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home" class="footer-link">Home</a></li>
+                            <li><a href="#about" class="footer-link">About</a></li>
+                            <li><a href="#education" class="footer-link">Education</a></li>
+                            <li><a href="#experience" class="footer-link">Experience</a></li>
+                            <li><a href="#skills" class="footer-link">Skills</a></li>
+                            <li><a href="#projects" class="footer-link">Projects</a></li>
+                            <li><a href="#contact" class="footer-link">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#" class="footer-link">Web Development</a></li>
+                            <li><a href="#" class="footer-link">UI/UX Design</a></li>
+                            <li><a href="#" class="footer-link">Mobile Apps</a></li>
+                            <li><a href="#" class="footer-link">Consulting</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Connect</h4>
+                        <div class="footer-social">
+                            <a href="https://github.com/amitshofficial" class="social-link" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/amitshofficial/" class="social-link" title="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://twitter.com/amitshofficial" class="social-link" title="Twitter" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/amitshofficial/" class="social-link" title="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <!-- <a href="#" class="social-icon" title="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a> -->
+                        </div>
+                        <div class="footer-contact">
+                            <p><i class="fas fa-envelope"></i> amitshofficial@gmail.com</p>
+                            <p><i class="fas fa-phone"></i> +91 9415112116</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <div class="footer-bottom-content">
+                        <div class="copyright">
+                            <p>&copy; 2025 Amit Sharma. All rights reserved.</p>
+                        </div>
+                        <div class="footer-bottom-links">
+                            <a href="#" class="footer-bottom-link">Privacy Policy</a>
+                            <a href="#" class="footer-bottom-link">Terms of Service</a>
+                            <!-- <a href="#" class="footer-bottom-link">Sitemap</a> -->
+                        </div>
+                    </div>
+                    <div class="back-to-top" id="backToTop">
+                        <i class="fas fa-chevron-up"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Animated Background Elements -->
+        <div class="footer-bg-animation">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+    </footer>
+
+    <!-- Contact Form Handler Script - Pure JavaScript with EmailJS -->
+    <script>
+        // Initialize EmailJS
+        (function() {
+            emailjs.init({
+                publicKey: "vOzNlx6A56N2Pgqph" // Replace with your EmailJS public key
+            });
+        })();
+
+        // Contact Form Handling
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contactForm');
+            const btnText = document.querySelector('.btn-text');
+            const btnLoader = document.querySelector('.btn-loader');
+            const formStatus = document.querySelector('.form-status');
+            const phoneInput = document.getElementById('phone');
+
+            // Phone number formatting
+            if (phoneInput) {
+                phoneInput.addEventListener('input', function(e) {
+                    let value = e.target.value.replace(/\D/g, ''); // Remove non-digits
+                    if (value.length > 10) {
+                        value = value.slice(0, 10); // Limit to 10 digits
+                    }
+                    e.target.value = value;
+                });
+
+                phoneInput.setAttribute('pattern', '[0-9]{10}');
+                phoneInput.setAttribute('title', 'Please enter a 10-digit phone number');
+            }
+
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Show loading state
+                    btnText.style.display = 'none';
+                    btnLoader.style.display = 'inline-block';
+                    formStatus.innerHTML = '';
+                    
+                    // Get form data with all details
+                    const formData = {
+                        from_name: document.getElementById('name').value,
+                        from_email: document.getElementById('email').value,
+                        phone: document.getElementById('phone').value,
+                        subject: document.getElementById('subject').value,
+                        message: document.getElementById('message').value,
+                        to_email: 'amitshofficial@gmail.com',
+                        // Additional fields for better email formatting
+                        reply_to: document.getElementById('email').value,
+                        full_message: `
+📧 New Contact Form Submission
+
+👤 Name: ${document.getElementById('name').value}
+📧 Email: ${document.getElementById('email').value}
+📞 Phone: ${document.getElementById('phone').value}
+📝 Subject: ${document.getElementById('subject').value}
+
+💬 Message:
+${document.getElementById('message').value}
+
+---
+This email was sent from your portfolio contact form.
+                        `.trim()
+                    };
+
+                    // Method 1: EmailJS (Primary)
+                    emailjs.send('service_eoycho5', 'template_xfba84g', formData)
+                        .then(function(response) {
+                            // Success message
+                            formStatus.innerHTML = `
+                                <div class="success-message">
+                                    <i class="fas fa-check-circle"></i>
+                                    <strong>✅ Message sent successfully!</strong> 
+                                    <p>Thank you for reaching out. I'll get back to you within 24 hours!</p>
+                                </div>
+                            `;
+                            contactForm.reset();
+                            
+                            // Auto-hide success message after 5 seconds
+                            setTimeout(() => {
+                                if (formStatus.querySelector('.success-message')) {
+                                    formStatus.innerHTML = '';
+                                }
+                            }, 5000);
+                        })
+                        .catch(function(error) {
+                            console.log('EmailJS failed:', error);
+                            
+                            // Method 2: Formspree fallback
+                            sendViaFormspree(formData);
+                        })
+                        .finally(function() {
+                            // Reset button state
+                            btnText.style.display = 'inline-block';
+                            btnLoader.style.display = 'none';
+                        });
+                });
+            }
+
+            // Formspree fallback function with all details
+            function sendViaFormspree(formData) {
+                const formSpreeData = new FormData();
+                formSpreeData.append('name', formData.from_name);
+                formSpreeData.append('email', formData.from_email);
+                formSpreeData.append('phone', formData.phone);
+                formSpreeData.append('subject', formData.subject);
+                formSpreeData.append('message', formData.message);
+                // Add formatted message with all details
+                formSpreeData.append('_subject', `New Contact: ${formData.subject}`);
+                formSpreeData.append('_autoresponse', 'Thank you for contacting me! I will get back to you soon.');
+
+                fetch('https://formspree.io/f/xdkobpye', {
+                    method: 'POST',
+                    body: formSpreeData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                })
+                .then(response => {
+                    if (response.ok) {
+                        formStatus.innerHTML = `
+                            <div class="success-message">
+                                <i class="fas fa-check-circle"></i>
+                                <strong>✅ Message sent successfully!</strong> 
+                                <p>Thank you for reaching out. I'll get back to you within 24 hours!</p>
+                            </div>
+                        `;
+                        contactForm.reset();
+                        
+                        setTimeout(() => {
+                            if (formStatus.querySelector('.success-message')) {
+                                formStatus.innerHTML = '';
+                            }
+                        }, 5000);
+                    } else {
+                        throw new Error('Formspree failed');
+                    }
+                })
+                .catch(error => {
+                    console.log('Formspree also failed:', error);
+                    
+                    // Method 3: Local email client fallback
+                    showEmailFallback(formData);
+                });
+            }
+
+            // Email client fallback with complete details
+            function showEmailFallback(formData) {
+                const emailBody = `
+📧 NEW CONTACT FORM SUBMISSION
+
+👤 Full Name: ${formData.from_name}
+📧 Email Address: ${formData.from_email}
+📞 Phone Number: ${formData.phone}
+📝 Subject: ${formData.subject}
+
+💬 Message:
+${formData.message}
+
+---
+📅 Sent: ${new Date().toLocaleString()}
+🌐 Source: Portfolio Contact Form
+                `.trim();
+
+                const emailSubject = `New Contact: ${formData.subject} - ${formData.from_name}`;
+                const mailtoLink = `mailto:amitsharma91415@gmail.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
+
+                formStatus.innerHTML = `
+                    <div class="error-message">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <strong>⚠️ Email service temporarily unavailable</strong>
+                        <p>Please use one of these alternatives:</p>
+                        <div class="fallback-options">
+                            <a href="${mailtoLink}" class="email-link" target="_blank">
+                                � Open Email Client
+                            </a>
+                            <a href="https://wa.me/919415112116?text=${encodeURIComponent('Hi, I want to get in touch! Name: ' + formData.from_name + ', Email: ' + formData.from_email + ', Phone: ' + formData.phone)}" 
+                               class="whatsapp-link" target="_blank">
+                               📱 WhatsApp: +91 9415112116
+                            </a>
+                        </div>
+                    </div>
+                `;
+            }
+        });
+    </script>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

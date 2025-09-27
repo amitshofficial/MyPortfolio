@@ -1,0 +1,52 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "description": "An attractive and engaging animated portfolio website with modern animations, cursor effects, 3D elements, and typewriter effects",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "dev": "live-server --port=3000 --watch=.",
+    "build": "echo 'Building portfolio...' && echo 'Portfolio built successfully!'",
+    "serve": "http-server -p 8080",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "portfolio",
+    "html",
+    "css",
+    "javascript",
+    "typescript",
+    "nodejs",
+    "animation",
+    "3d-effects",
+    "typewriter",
+    "cursor-animation",
+    "responsive",
+    "modern-design"
+  ],
+  "author": "Amit Sharma",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "http-server": "^14.1.1",
+    "typescript": "^5.0.0",
+    "@types/node": "^18.0.0",
+    "concurrently": "^8.0.0",
+    "sass": "^1.60.0"
+  },
+  "dependencies": {
+    "particles.js": "^2.0.0",
+    "aos": "^2.3.4",
+    "three": "^0.150.0",
+    "gsap": "^3.12.0",
+    "locomotive-scroll": "^4.1.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amitshofficial/myportfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amitshofficial/myportfolio/issues"
+  },
+  "homepage": "https://github.com/amitshofficial/myportfolio"
+}
